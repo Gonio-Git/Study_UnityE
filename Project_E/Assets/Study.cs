@@ -10,7 +10,6 @@ public class Study : MonoBehaviour
     public bool var04 = true;
 
     [SerializeField]
-    string aaaa = "";
     void Start()
     {
         Debug.Log(this.say);
